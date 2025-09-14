@@ -1,6 +1,10 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using SmartService.Application.Interfaces.EFRepositories;
+using SmartService.Application.Interfaces.EFUnitOfWork;
+using SmartService.Persistence.Repositories.EFRepositories;
+using SmartService.Persistence.Repositories.EFUnitOfWork;
 
 namespace SmartService.Persistence.Extensions
 {
@@ -15,8 +19,7 @@ namespace SmartService.Persistence.Extensions
                 {
                     sqlOptions.MigrationsAssembly(typeof(SmartServiceContext).Assembly.GetName().Name).EnableRetryOnFailure();
                 });
-            });
-
+            });          
             return services;
         }
     }

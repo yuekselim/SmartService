@@ -31,6 +31,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartService.WepApi", "src\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SamrService.BlazorApp", "src\Clients\SamrService.BlazorApp\SamrService.BlazorApp.csproj", "{79926D19-41E8-4B3B-92CF-96C12E8D7A34}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartService.Persistence.Dapper", "src\Api\Infrastructur\SmartService.Persistence.Dapper\SmartService.Persistence.Dapper.csproj", "{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +59,10 @@ Global
 		{79926D19-41E8-4B3B-92CF-96C12E8D7A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{79926D19-41E8-4B3B-92CF-96C12E8D7A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{79926D19-41E8-4B3B-92CF-96C12E8D7A34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -74,6 +80,7 @@ Global
 		{ECA9F872-F4F5-4293-8246-AE6B63309CA5} = {B64D6386-11A6-4051-BA4B-0D346CD5F93B}
 		{DBF94876-AC97-4B0F-8DEF-DF85AFFEF297} = {0E0551F7-2D07-44BC-AE6E-7EC7726B63A7}
 		{79926D19-41E8-4B3B-92CF-96C12E8D7A34} = {C0C58445-FA51-4D26-A4E0-EA86ECD805A3}
+		{BE2F9ADD-DBCF-4200-9F9E-746800DEB6A0} = {B64D6386-11A6-4051-BA4B-0D346CD5F93B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {9E66C9D1-6065-46E4-A390-AFC78E258D4C}
