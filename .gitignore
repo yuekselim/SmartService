@@ -1,0 +1,35 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Rider / JetBrains IDE
+.idea/
+*.iml
+
+# NuGet packages (they can be restored)
+packages/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Publish output
+publish/
+out/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# User secrets (global, but keep ignored as a safety net)
+secrets.json
+
+# Local configuration files (should not be pushed with secrets)
+appsettings.Development.json
+appsettings.*.Local.json
+*.env
